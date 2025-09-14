@@ -1,0 +1,107 @@
+header {
+  width: 100vw;
+  position: fixed;
+  z-index: 50;
+}
+div.header_1 {
+  width: 100vw;
+  height: 100px;
+  background-color: black;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 2px 2px 2px lightslategray, inset -2px -2px 2px lightslategray;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  transition: 1s;
+  &:hover {
+    background-color: darkcyan;
+  }
+}
+.header_1 > h1 {
+  text-align: center;
+  color: aliceblue;
+  font-size: 20px;
+  font-family: iran;
+}
+.header_1 > span {
+  font-size: 30px;
+  color: azure;
+}
+.header_1 > div.header_1_2 {
+  width: 200px;
+  height: 50px;
+  background-color: cadetblue;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header_1_2 > span.header_1_2 {
+  font-size: 20px;
+  color: aliceblue;
+}
+nav {
+  width: 100vw;
+  height: 50px;
+  background-color: aliceblue;
+}
+nav > ul {
+  width: 100vw;
+  height: 50px;
+  background-color: aliceblue;
+  list-style: none;
+  display: flex;
+  flex-flow: row wrap;
+  gap: 100px;
+  align-items: center;
+  justify-content: center;
+}
+nav > ul > li {
+  width: 150px;
+  height: 30;
+  line-height: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 0px 5px black;
+  text-align: center;
+  transition: 1s;
+  &:hover > ul.menu {
+    display: block;
+  }
+}
+nav > ul > li > a {
+  text-decoration: none;
+  color: darkslategray;
+  font-family: iran;
+  font-size: 14px;
+  display: block;
+}
+nav > ul > li > a > i#t {
+  color: orange;
+}
+ul.menu {
+  width: auto;
+  height: auto;
+  list-style: none;
+  display: none;
+  position: absolute;
+}
+.menu > li {
+  width: 150px;
+  height: 30;
+  line-height: 30px;
+  display: inline-block;
+  border-radius: 20px;
+  background-color: lightsteelblue;
+  box-shadow: 0px 0px 5px black;
+  text-align: center;
+}
+.menu > li > a {
+  text-decoration: none;
+  color: darkslategray;
+  font-family: iran;
+  font-size: 14px;
+  display: block;
+}
